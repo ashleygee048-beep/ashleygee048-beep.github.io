@@ -662,7 +662,7 @@ body > footer {
    Footer
    ============================================ */
 footer {
-    background: var(--dark);
+    background: linear-gradient(rgba(6,6,6,0.82), rgba(6,6,6,0.82)), url('../images/site/footer-bg.png') center center / cover no-repeat;
     padding: 4rem 0 2rem;
     border-top: 1px solid var(--gray-800);
 }

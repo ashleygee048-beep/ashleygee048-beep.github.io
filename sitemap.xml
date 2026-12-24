@@ -1,57 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://www.autogatelink.com/index.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <loc>https://www.autogatelink.com/</loc>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/products.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/accessories.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/about.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/news.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/contact.html</loc>
-        <lastmod>2026-11-16</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.6</priority>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/news/a5-vs-k8-garage-door-opener.html</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/news/garage-door-accessories-explained.html</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.autogatelink.com/news/gate-motor-eu-compliance.html</loc>
-        <lastmod>2026-11-05</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/wholesale-pricing-factors.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/a5-vs-k8-comparison.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/chain-vs-belt-drive.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/433-vs-868-mhz.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/warranty-returns-spare-parts.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/oem-odm-order-process.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/ce-en12453-rcm-compliance.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.autogatelink.com/guides/choose-opener-by-door-weight.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 </urlset>
