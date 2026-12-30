@@ -19,7 +19,9 @@
     <meta name="twitter:title" content="Contact Autogatelink: Request a Garage Door Opener Quote (2026)">
     <meta name="twitter:description" content="Contact Autogatelink for garage door openers, replacement parts and accessories. Email info@autogatelink.com or message us on WhatsApp. OEM and ODM inquiries welcome &mdash; quotation within 24 hours.">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <!-- site.css -->
     <link rel="stylesheet" href="css/site.css">
     <style>
@@ -136,15 +138,21 @@
                         <div class="form-group">
                             <label for="product">Product Interest *</label>
                             <select id="product" name="product" required>
-                                <option value="">Select a product</option>
-                                <option value="glhw200">GLHW200 Sliding Gate Motor</option>
-                                <option value="garage">Garage Door Motor</option>
-                                <option value="swing">Swing Gate Motor</option>
-                                <option value="custom">Custom/OEM Solution</option>
-                                <option value="multiple">Multiple Products</option>
+                                <option value="">Select a product or category</option>
+                                <option value="a5-std-800">A5 STD 800N Garage Door Opener</option>
+                                <option value="a5-std-1000">A5 STD 1000N Garage Door Opener</option>
+                                <option value="k8-plus-pro">K8 Plus Pro Garage Door Opener (800–1500N)</option>
+                                <option value="gear-41c4220a">41C4220A Gear &amp; Sprocket Kit</option>
+                                <option value="rc-2630aio">2630AIO Universal Multi-Frequency Remote</option>
+                                <option value="hw-2701dg">2701DG Decorative Hinge &amp; Handle Kit</option>
+                                <option value="rx-9102">9102 Universal 2-CH Receiver</option>
+                                <option value="wifi-9103">9103 Wi-Fi Garage Door Opener</option>
+                                <option value="spare-parts">Spare Parts Replenishment</option>
+                                <option value="oem-odm">OEM / ODM Custom Solution</option>
+                                <option value="multiple">Multiple Models / Mixed Order</option>
                             </select>
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="quantity">Estimated Quantity</label>
                             <select id="quantity" name="quantity">
@@ -156,7 +164,85 @@
                                 <option value="container">Full Container</option>
                             </select>
                         </div>
-                        
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="door_weight">Door Weight</label>
+                                <select id="door_weight" name="door_weight">
+                                    <option value="">Select door weight</option>
+                                    <option value="up-to-100">Up to 100 kg</option>
+                                    <option value="101-150">101–150 kg</option>
+                                    <option value="151-210">151–210 kg</option>
+                                    <option value="over-210">Over 210 kg</option>
+                                    <option value="not-sure">Not sure yet</option>
+                                    <option value="na">Not applicable (accessories)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="door_area">Door Area</label>
+                                <select id="door_area" name="door_area">
+                                    <option value="">Select door area</option>
+                                    <option value="up-to-10">Up to 10 m&sup2;</option>
+                                    <option value="10-15">10–15 m&sup2;</option>
+                                    <option value="15-20">15–20 m&sup2;</option>
+                                    <option value="over-20">Over 20 m&sup2;</option>
+                                    <option value="not-sure">Not sure yet</option>
+                                    <option value="na">Not applicable (accessories)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="drive_type">Drive Type</label>
+                                <select id="drive_type" name="drive_type">
+                                    <option value="">Select drive type</option>
+                                    <option value="chain">Chain drive</option>
+                                    <option value="belt">Belt drive</option>
+                                    <option value="c-rail">C rail</option>
+                                    <option value="not-sure">Not sure yet</option>
+                                    <option value="na">Not applicable (accessories)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="frequency">Frequency</label>
+                                <select id="frequency" name="frequency">
+                                    <option value="">Select frequency</option>
+                                    <option value="433">433 MHz</option>
+                                    <option value="868">868 MHz</option>
+                                    <option value="dual">Dual / multi-frequency</option>
+                                    <option value="not-sure">Not sure yet</option>
+                                    <option value="na">Not applicable (accessories)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="incoterms">Preferred Incoterms</label>
+                                <select id="incoterms" name="incoterms">
+                                    <option value="">Select shipping term</option>
+                                    <option value="ddp">DDP (delivered duty paid)</option>
+                                    <option value="fob">FOB</option>
+                                    <option value="exw">EXW</option>
+                                    <option value="cif">CIF</option>
+                                    <option value="advise">Please advise the best option</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="cert_docs">Certification Documents</label>
+                                <select id="cert_docs" name="cert_docs">
+                                    <option value="">Select documents</option>
+                                    <option value="ce">CE marking</option>
+                                    <option value="en12453">EN 12453 / EN 12445 test reports</option>
+                                    <option value="rcm">RCM (Australia / New Zealand)</option>
+                                    <option value="full-set">Full documentation package</option>
+                                    <option value="none">Not required</option>
+                                    <option value="advise">Please advise what applies</option>
+                                </select>
+                            </div>
+                        </div>
+
                         <div class="form-group">
                             <label for="country">Destination Country *</label>
                             <input type="text" id="country" name="country" required placeholder="e.g., Germany, USA, Australia">
@@ -213,12 +299,12 @@
                     
                     <div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-light); border-radius: 12px;">
                         <h4 style="margin-bottom: 1rem; color: var(--dark);">Why Choose Us?</h4>
-                        <ul style="list-style: none; color: var(--gray-600); font-size: 0.9rem;">
-                            <li style="margin-bottom: 0.5rem;">✓ Factory direct pricing</li>
-                            <li style="margin-bottom: 0.5rem;">✓ CE certified products</li>
-                            <li style="margin-bottom: 0.5rem;">✓ 2-year warranty</li>
-                            <li style="margin-bottom: 0.5rem;">✓ DDP shipping available</li>
-                            <li>✓ OEM/ODM services</li>
+                        <ul style="list-style: none; color: var(--gray-600); font-size: 0.9rem; padding: 0; margin: 0;">
+                            <li style="margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.55rem;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Factory direct pricing</span></li>
+                            <li style="margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.55rem;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>CE certified products</span></li>
+                            <li style="margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.55rem;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>2-year warranty</span></li>
+                            <li style="margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.55rem;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>DDP shipping available</span></li>
+                            <li style="display: flex; align-items: center; gap: 0.55rem;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>OEM/ODM services</span></li>
                         </ul>
                     </div>
                 </div>

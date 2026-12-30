@@ -324,3 +324,16 @@ body > * { min-width: 0; }
 @media (max-width: 768px) {
     .photo-band { height: 120px; }
 }
+
+/* ===== 7. PRIMARY BUTTON LEGIBILITY =====
+   Content-area link rules (.guide-body a, .news-body a) have higher
+   specificity than .btn-primary and turned CTA button labels orange
+   on an orange background. Keep all primary buttons white and un-underlined. */
+.btn-primary,
+.btn-primary:link,
+.btn-primary:visited,
+.btn-primary:hover,
+.btn-primary:focus {
+    color: #fff;
+    text-decoration: none;
+}
