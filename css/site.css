@@ -337,3 +337,15 @@ body > * { min-width: 0; }
     color: #fff;
     text-decoration: none;
 }
+
+/* ===== 8. MOBILE LONG H1 PROTECTION (2027-01-01 keyword updates) =====
+   Longer keyword-aligned H1s (e.g. "Garage Door Openers & Operators")
+   overflowed 390px viewports. Scale down only on narrow screens. */
+@media (max-width: 768px) {
+    .page-header h1,
+    .page-hero h1 {
+        font-size: clamp(1.45rem, 6.2vw, 2.1rem);
+        line-height: 1.22;
+        overflow-wrap: break-word;
+    }
+}
