@@ -349,3 +349,93 @@ body > * { min-width: 0; }
         overflow-wrap: break-word;
     }
 }
+
+/* ===== 9. SHARED DATA TABLE TYPOGRAPHY (GEO / GUIDE / NEWS TABLES) =====
+   All 18 content tables use .table-wrap > <table> without a table class, so
+   they fell back to browser defaults: centred headers, zero cell padding,
+   no row separators and blue underlined links. Align them with the dark-header
+   .spec-table styling already used by the product parameter tables. */
+.table-wrap { width: 100%; max-width: 100%; margin: 1.5rem 0 2rem; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    font-size: .86rem;
+    line-height: 1.55;
+}
+.table-wrap thead { background: var(--dark); }
+.table-wrap th {
+    background: var(--dark);
+    color: var(--white);
+    font-weight: 600;
+    font-size: .78rem;
+    letter-spacing: .02em;
+    text-align: left;
+    vertical-align: top;
+    padding: .8rem .95rem;
+    border-right: 1px solid rgba(255, 255, 255, .12);
+    white-space: normal;
+}
+.table-wrap th:last-child { border-right: none; }
+.table-wrap td {
+    color: var(--gray-700);
+    text-align: left;
+    vertical-align: top;
+    padding: .78rem .95rem;
+    border-bottom: 1px solid #ececec;
+    border-right: 1px solid #f0f0f0;
+    overflow-wrap: break-word;
+}
+.table-wrap td:last-child { border-right: none; }
+.table-wrap tbody tr:nth-child(even) { background: #fafafa; }
+.table-wrap tbody tr:hover { background: var(--primary-light); }
+.table-wrap tbody tr:last-child td { border-bottom: none; }
+.table-wrap td:first-child { font-weight: 600; color: var(--gray-900); }
+
+/* Content links inside tables and GEO answer boxes on root pages had no
+   global link reset and rendered as browser-default blue underlined links. */
+.table-wrap table a,
+.table-wrap table a:link,
+.table-wrap table a:visited,
+.geo-answer a,
+.geo-answer a:link,
+.geo-answer a:visited {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 107, 0, .35);
+}
+.table-wrap table a:hover,
+.table-wrap table a:focus,
+.geo-answer a:hover,
+.geo-answer a:focus {
+    color: var(--primary-dark);
+    border-bottom-color: var(--primary-dark);
+}
+.table-wrap td:first-child a { white-space: nowrap; }
+
+/* Balanced columns for the two new 4-column compatibility matrices */
+#door-types table th:nth-child(1), #door-types table td:nth-child(1) { width: 23%; }
+#door-types table th:nth-child(2), #door-types table td:nth-child(2) { width: 24%; }
+#door-types table th:nth-child(3), #door-types table td:nth-child(3) { width: 27%; }
+#door-types table th:nth-child(4), #door-types table td:nth-child(4) { width: 26%; }
+#accessory-matrix table th:nth-child(1), #accessory-matrix table td:nth-child(1) { width: 15%; }
+#accessory-matrix table th:nth-child(2), #accessory-matrix table td:nth-child(2) { width: 20%; }
+#accessory-matrix table th:nth-child(3), #accessory-matrix table td:nth-child(3) { width: 34%; }
+#accessory-matrix table th:nth-child(4), #accessory-matrix table td:nth-child(4) { width: 31%; }
+
+@media (max-width: 900px) {
+    .table-wrap table { min-width: 560px; font-size: .8rem; }
+    .table-wrap th,
+    .table-wrap td { padding: .65rem .7rem; }
+}
+@media (max-width: 560px) {
+    .table-wrap table { min-width: 440px; font-size: .74rem; }
+    .table-wrap th,
+    .table-wrap td { padding: .5rem .55rem; }
+    #accessory-matrix table th:nth-child(1), #accessory-matrix table td:nth-child(1) { width: 21%; }
+    #accessory-matrix table th:nth-child(2), #accessory-matrix table td:nth-child(2) { width: 19%; }
+}
